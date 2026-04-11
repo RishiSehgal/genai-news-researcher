@@ -1,0 +1,12 @@
+streamlit==1.37.0
+langchain==0.2.12
+langchain-community==0.2.11
+langchain-google-genai==1.0.8
+unstructured==0.14.8
+faiss-cpu==1.8.0
+python-dotenv==1.0.1
+sentence-transformers==3.0.1
+huggingface-hub==0.24.5
+beautifulsoup4==4.12.3
+requests==2.32.3
+nltk==3.8.1
